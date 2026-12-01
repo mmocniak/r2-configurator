@@ -3,13 +3,13 @@
    before app.js. See CONTRIBUTING.md → "Adding or maintaining a vehicle dataset".
    Data owner: mmocniak.
    Prices last verified against rivian.com's builder ruleset + the Gear Shop
-   (Shopify product JSON) on 2026-11-01 via validation/r2-config/snapshot.js. */
+   (Shopify product JSON) on 2026-12-01 via validation/r2-config/snapshot.js. */
 var VEHICLES = (typeof VEHICLES !== 'undefined' && VEHICLES) || {};
 
 VEHICLES.r2 = {
   id:'r2',
   name:'R2',
-  verified:'2026-11',
+  verified:'2026-12',
   /* Rivian visualizer program segment used in the CDN image URLs (color chips,
      interior chips, 360 hero renders). Discover a vehicle's program from the live
      configurator's 360 image URL. */
@@ -139,7 +139,6 @@ VEHICLES.r2 = {
       {id:'screen',name:'Screen Protectors',price:65,icon:'monitor',img:'https://gearshop.rivian.com/cdn/shop/files/R2_Screen_protector_Center_Display_Final.png?v=1778790077&width=240',link:'https://gearshop.rivian.com/products/r2-screen-protectors',note:'Protectors for the center + driver displays.'},
       {id:'seatback',name:'Seatback Device Holder',price:150,icon:'tablet',img:'https://gearshop.rivian.com/cdn/shop/files/Seatback-Device-Holder-Vertical-Front-ND.png?v=1764965097&width=240',link:'https://gearshop.rivian.com/products/seatback-device-holder',note:'Mounts a tablet or phone to the seatback.'},
       {id:'kitchen',name:'Travel Kitchen',price:1400,icon:'utensils',img:'https://gearshop.rivian.com/cdn/shop/files/Travel-Kitchen-Hero.jpg?v=1752682568&width=240',link:'https://gearshop.rivian.com/products/travel-kitchen',note:'Portable camp kitchen with induction cooktop; pairs with Camp Mode.'},
-      {id:'bikeroof',name:'Rooftop Bike Mount',price:300,icon:'bike',img:'https://gearshop.rivian.com/cdn/shop/products/Bike-Mount-Primary-01_znecvj.webp?v=1750724235&width=240',link:'https://gearshop.rivian.com/products/rooftop-bike-mount',note:'Roof-mounted bike carrier. <b>Needs crossbars.</b>'},
       {id:'bikehitch',name:'Küat Piston SR Hitch Rack',price:575,icon:'bike',img:'https://gearshop.rivian.com/cdn/shop/files/KUAT-for-Rivian-Bike-Mount-Primary-01_1.jpg?v=1750724157&width=240',link:'https://gearshop.rivian.com/products/kuat-piston-sr',note:'Hitch-mounted Küat Piston SR; holds 2 bikes, tool-free.'}
     ]},
     {grp:'Gear Shop: Sun &amp; interior care',items:[
@@ -183,5 +182,5 @@ VEHICLES.r2 = {
       {id:'wheel21',name:'21&quot; Liquid Tungsten All-Season Wheel and Tire Set',price:4521,icon:'wheel',img:'https://gearshop.rivian.com/cdn/shop/files/R2_WHEEL_21_Liquid_Tungsten_Single.png?v=1780619947&width=240',link:'https://gearshop.rivian.com/products/r2-21-liquid-tungsten-all-season-wheel-and-tire-set',note:'Pirelli all-season tires, 32&quot; overall. Installs at a Service Center.'}
     ]}
   ],
-  accFootnote:'Not yet priced by Rivian: Field Outlet (V2L power-out), Treehouse rooftop tent, detachable wheeled cargo box and roof cargo box. Optional wheel/tire sets (20&quot; Black Sand all-terrain $5,261, 21&quot; Liquid Tungsten $4,521) install at a Service Center. Every R2 also includes built-in camping features at no cost — fold-flat rear seats, open-air cabin, in-cabin 120V outlet, Camp Mode auto-leveling and a heat pump. Prices from Rivian&rsquo;s R2 Gear Shop / configurator, November 2026.'
+  accFootnote:'Not yet priced by Rivian: Field Outlet (V2L power-out), Treehouse rooftop tent, detachable wheeled cargo box and roof cargo box. Optional wheel/tire sets (20&quot; Black Sand all-terrain $5,261, 21&quot; Liquid Tungsten $4,521) install at a Service Center. Every R2 also includes built-in camping features at no cost — fold-flat rear seats, open-air cabin, in-cabin 120V outlet, Camp Mode auto-leveling and a heat pump. Prices from Rivian&rsquo;s R2 Gear Shop / configurator, December 2026.'
 };

@@ -43,7 +43,7 @@ const DRIVE_CODE = { rwd: 'DTN-RWDS', rwdlr: 'DTN-RWD', awdlr: 'DTN-AWDL' };
 const ADDON_CODE = { autonomy: 'AUTO-RAP01', tow: 'TOW-001', spare: 'SPT-1R2' };
 /* Builder "Accessories" group (orderable with the car) → our accessories[].items[].id.
    Everything in this group is expected in our gear list; an unmapped code is a finding. */
-const ACCESSORY_CODE = { PROCGR9EN2: 'wall', ACERRPC001: 'portable', PROC40WJ94: 'j1772', PROC7DQTIG: 'ccs', PROCSHQ0DS: 'mats', ACERCB2001: 'crossbars', PROCFTAJXN: 'cargocover', PROCEGZLXP: 'carcover', PROCJ4Z0CV: 'sunshade', PROCE991DW: 'screen', PROCDERMLE: 'seatback' };
+const ACCESSORY_CODE = { PROCGR9EN2: 'wall', ACERRPC001: 'portable', PROC40WJ94: 'j1772', PROC7DQTIG: 'ccs', PROCSHQ0DS: 'mats', ACERCB2001: 'crossbars', PROCFTAJXN: 'cargocover', PROCEGZLXP: 'carcover', PROCJ4Z0CV: 'sunshade', PROCE991DW: 'screen', PROCDERMLE: 'seatback', PROCGMW3I0: 'roofshade', PROCGQ0CYF: 'rearshades' };
 const GROUP_OF = { EXP: 'colors', WHL: 'wheels', INT: 'interiors', DTN: 'drivetrains', ACCESSORIES: 'accessories' };
 
 const args = process.argv.slice(2);
