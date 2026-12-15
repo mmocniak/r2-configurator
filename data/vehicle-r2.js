@@ -49,7 +49,7 @@ VEHICLES.r2 = {
         {id:'awdlr',name:'All-Wheel Drive',  sub:'Long range',    price:7000, range:330, hp:450, z60:'4.6s', tow:'4,400 lb', drive:'AWD', motors:'Dual-motor',   pack:'Large pack · ~87.9 kWh', avail:'Spring 2027', note:'All-Terrain drive mode'}
       ],
       colors:['esker','glacier','midnight','halfmoon','forest'],
-      wheels:[{id:'19a',code:'19A',name:'19" Machined Graphite',price:0,rd:0,note:'Included'},{id:'20b',code:'20B',name:'20" Bicolor Carbon',price:1000,rd:-5}],
+      wheels:[{id:'19mg',code:'19MG',name:'19" Machined Graphite All-Season',price:0,rd:0,note:'Included'},{id:'20b',code:'20B',name:'20" Bicolor Carbon',price:1000,rd:-5}],
       interior:[{id:'sbc',code:'INT-SBC',name:'Black Crater',price:0,hex:'#2c2c2e',note:'Standard'}],
       includes:['Single-motor RWD','Standard interior + audio','19" all-season wheels'],
       autoIncl:false},
@@ -115,7 +115,7 @@ VEHICLES.r2 = {
      Each has its own Cloudinary filename + version (no parametric wheel-chip path exists).
      NB: the 20AT (Black Sand A/T) swatch is named "20a…" on Rivian's CDN — not a typo. */
   wheelSwatch:{
-    '19A':'v1772237143/shop/Builder/Options/Wheels/Swatches/whl-19a_trdbcs.png',
+    '19MG':'v1772237143/shop/Builder/Options/Wheels/Swatches/whl-19a_trdbcs.png',
     '20B':'v1772237143/shop/Builder/Options/Wheels/Swatches/whl-20b_yxhhqk.png',
     '21B':'v1771872482/shop/Builder/Options/Wheels/Swatches/21b_v3v9z0.png',
     '20AT':'v1771872482/shop/Builder/Options/Wheels/Swatches/20a_emtwr0.png'
