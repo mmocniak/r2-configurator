@@ -3,13 +3,13 @@
    before app.js. See CONTRIBUTING.md → "Adding or maintaining a vehicle dataset".
    Data owner: mmocniak.
    Prices last verified against rivian.com's builder ruleset + the Gear Shop
-   (Shopify product JSON) on 2026-12-01 via validation/r2-config/snapshot.js. */
+   (Shopify product JSON) on 2027-01-01 via validation/r2-config/snapshot.js. */
 var VEHICLES = (typeof VEHICLES !== 'undefined' && VEHICLES) || {};
 
 VEHICLES.r2 = {
   id:'r2',
   name:'R2',
-  verified:'2026-12',
+  verified:'2027-01',
   /* Rivian visualizer program segment used in the CDN image URLs (color chips,
      interior chips, 360 hero renders). Discover a vehicle's program from the live
      configurator's 360 image URL. */
@@ -53,7 +53,7 @@ VEHICLES.r2 = {
       interior:[{id:'sbc',code:'INT-SBC',name:'Black Crater',price:0,hex:'#2c2c2e',note:'Standard'}],
       includes:['Single-motor RWD','Standard interior + audio','19" all-season wheels'],
       autoIncl:false},
-    premium:{name:'R2 Premium',short:'Premium',price:53990,drive:'AWD',motors:'Dual-motor',hp:450,range:330,z60:'4.6s',tow:'4,400 lb',avail:'Late 2026',folder:'premium',
+    premium:{name:'R2 Premium',short:'Premium',price:51990,drive:'AWD',motors:'Dual-motor',hp:450,range:330,z60:'4.6s',tow:'4,400 lb',avail:'Late 2026',folder:'premium',
       colors:['esker','glacier','midnight','catalina','halfmoon','forest'],
       wheels:[{id:'20b',code:'20B',name:'20" Bicolor Carbon',price:0,rd:0,note:'Included'},{id:'21b',code:'21B',name:'21" Liquid Tungsten',price:2000,rd:-8}],
       interior:[{id:'pbc',code:'INT-PBC',name:'Black Crater Signature',price:0,hex:'#2c2c2e',note:'Included'},{id:'pcc',code:'INT-PCC',name:'Coastal Cloud Signature',price:1000,hex:'#c9cfca'}],
@@ -182,5 +182,5 @@ VEHICLES.r2 = {
       {id:'wheel21',name:'21&quot; Liquid Tungsten All-Season Wheel and Tire Set',price:4521,icon:'wheel',img:'https://gearshop.rivian.com/cdn/shop/files/R2_WHEEL_21_Liquid_Tungsten_Single.png?v=1780619947&width=240',link:'https://gearshop.rivian.com/products/r2-21-liquid-tungsten-all-season-wheel-and-tire-set',note:'Pirelli all-season tires, 32&quot; overall. Installs at a Service Center.'}
     ]}
   ],
-  accFootnote:'Not yet priced by Rivian: Field Outlet (V2L power-out), Treehouse rooftop tent, detachable wheeled cargo box and roof cargo box. Optional wheel/tire sets (20&quot; Black Sand all-terrain $5,261, 21&quot; Liquid Tungsten $4,521) install at a Service Center. Every R2 also includes built-in camping features at no cost — fold-flat rear seats, open-air cabin, in-cabin 120V outlet, Camp Mode auto-leveling and a heat pump. Prices from Rivian&rsquo;s R2 Gear Shop / configurator, December 2026.'
+  accFootnote:'Not yet priced by Rivian: Field Outlet (V2L power-out), Treehouse rooftop tent, detachable wheeled cargo box and roof cargo box. Optional wheel/tire sets (20&quot; Black Sand all-terrain $5,261, 21&quot; Liquid Tungsten $4,521) install at a Service Center. Every R2 also includes built-in camping features at no cost — fold-flat rear seats, open-air cabin, in-cabin 120V outlet, Camp Mode auto-leveling and a heat pump. Prices from Rivian&rsquo;s R2 Gear Shop / configurator, January 2027.'
 };
