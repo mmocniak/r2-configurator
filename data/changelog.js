@@ -4,6 +4,9 @@
    as an R2 configuration-option change (renders an inline "Config" pill). List config
    bullets first within an entry. See CONTRIBUTING.md. */
 const CHANGELOG = [
+  { date: '2027-01-01', changes: [
+      { text: 'Lowered the R2 Premium starting price from $53,990 to $51,990 to match Rivian’s builder.', config: true }
+  ] },
   { date: '2026-12-15', changes: [
       { text: 'Renamed the R2 Standard wheel to 19" Machined Graphite All-Season to match Rivian’s builder.', config: true }
   ] },
